@@ -24,7 +24,7 @@
 
 > **앱·웹·서버·운영을 한 사람이 처음부터 끝까지 맡습니다.**
 
-2026년 4월부터 운영 중인 플랫폼 **간판ON**의 백엔드·프론트·Android/iOS 앱·인프라를 **혼자** 맡고 있습니다. (REST API 540+ · Java 3만+ 라인 · Vue 화면 740+)
+2026년 4월부터 운영 중인 플랫폼 **간판ON**의 백엔드·프론트·Android/iOS 앱·인프라를 **혼자** 맡고 있습니다. (REST API 860+ · Java 9만+ 라인 · Vue 화면·컴포넌트 890+ · 테스트 530+ 파일)
 그 밖에 **외주**로 업무관리 웹, 앱 MVP, 카카오톡 챗봇을 만들어 납품하고 운영까지 맡습니다.
 만드는 것만이 아니라 배포하고, 장애를 고치고, 스토어 정책에 맞춰 다시 올리는 일까지가 제 범위입니다.
 사수 없이 혼자 개발하는 공백은 **사람이 승인하고 AI가 왕복하는 검토 루프**와 **다른 모델끼리 교차 검증하는 월간 점검**으로 메웁니다. → [케이스 스터디](#-case-study--ai-에이전트-하네스-운영)
@@ -64,6 +64,7 @@
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### Database
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -100,7 +101,7 @@
 </tr>
 <tr>
 <td width="120" align="center">
-<img src="https://img.shields.io/badge/2026.02~-8957e5?style=flat-square" /><br/>
+<img src="https://img.shields.io/badge/2026.09~-8957e5?style=flat-square" /><br/>
 <b>외주</b>
 </td>
 <td>
@@ -191,7 +192,7 @@ flowchart LR
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-> REST API 540+ · Java 3만+ 라인 · Vue 화면·컴포넌트 740+ · 스토어 앱 2종
+> REST API 860+ · Java 9만+ 라인 · Vue 화면·컴포넌트 890+ · 테스트 530+ 파일 · 스토어 앱 2종
 
 - 간판 ON/OFF, 카테고리·지역 노출 알고리즘, 노출 통계 · 찜·구독, 푸시 알림
 - QR 랜딩(매장·학원·교회 랜딩, 메뉴판, 접수함) · 치매 안심태그(QR 스캔 → 보호자 연락·SMS 폴백)
@@ -301,8 +302,8 @@ flowchart LR
 <td width="60" align="center">🤖</td>
 <td>
 
-### [Horcrux](https://github.com/dwonc/horcrux) — Multi-AI Orchestration System
-`개인 프로젝트` `AI 인프라` `실무 활용`
+### Horcrux — Multi-AI Orchestration System
+`개인 프로젝트` `AI 인프라` `실무 활용` `비공개 저장소`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -336,7 +337,7 @@ flowchart LR
 <td width="60" align="center">📈</td>
 <td>
 
-### [Aegis-Trader](https://github.com/dwonc/Aegis-Trader) — AI 암호화폐 자동매매 시스템
+### Aegis-Trader — AI 암호화폐 자동매매 시스템
 `개인 프로젝트` `AI Trading`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -419,7 +420,7 @@ flowchart LR
 ### [GUGU Market](https://github.com/dwonc/gugumarket_frontend) — 중고거래 플랫폼
 `부트캠프 팀 프로젝트` `팀 리더`
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS_EB-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socket.io&logoColor=white)
@@ -441,7 +442,7 @@ flowchart LR
 <td width="60" align="center">🪞</td>
 <td>
 
-### Celeb Lookalike — AI 닮은꼴 연예인 찾기
+### [Celeb Lookalike](https://github.com/dwonc/celeb-lookalike) — AI 닮은꼴 연예인 찾기
 `개인 미니 프로젝트`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -483,6 +484,36 @@ flowchart LR
 <br/>
 
 ## 💡 Problem Solving Highlights
+
+<details>
+<summary><b>🚨 간판ON 운영 — 사진 업로드만 무한 로딩</b></summary>
+<br/>
+
+**상황**: 운영 중 사진 업로드만 로딩이 끝나지 않음. 재기동하면 잠시 풀렸다가 다시 발생  
+**원인**: 업로드 뒤 파일 권한 변경을 외부 프로세스로 호출하면서 출력 스트림을 읽지 않아 프로세스가 대기 상태로 남음 → 대기가 쌓여 톰캣 요청 스레드 고갈  
+**해결**: 외부 호출 제거·스트림 소비, 파일 소유자 점검 명령 표준화 · 원인과 조치를 문서로 남김
+
+</details>
+
+<details>
+<summary><b>🔐 간판ON 운영 — 인증 없는 API로 QR 자산 훼손 가능</b></summary>
+<br/>
+
+**상황**: QR 개통 흐름의 한 API가 인증 없이 상태를 확정 저장 → 비인증 POST 1회로 미개통 QR을 원격으로 망가뜨릴 수 있었음  
+**해결**: 해당 API의 쓰기를 제거하고, 확정 시점을 인증된 개통 단계로 옮김  
+**결과**: 공격 재현 3회에도 상태 유지 확인 · DDL 변경 0
+
+</details>
+
+<details>
+<summary><b>🚀 간판ON 운영 — 수동 배포가 운영 다운을 반복</b></summary>
+<br/>
+
+**상황**: kill·복사·재기동을 손으로 하다 프로세스가 스스로를 종료하는 사고가 4회 반복, 배포마다 다운타임  
+**해결**: 두 포트를 번갈아 쓰는 **블루-그린 배포 스크립트**로 단일화 · 헬스체크 뒤 전환 · 롤백 옵션과 점검 모드 플래그  
+**결과**: 스크립트 하나로 배포 · 배포 다운타임 제거
+
+</details>
 
 <details>
 <summary><b>🔍 Fast v2 Vision — 스크린샷 한 장으로 UI 버그 자동 수정</b></summary>
@@ -579,11 +610,6 @@ flowchart LR
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dwonc&theme=github-dark-blue&hide_border=true&background=0d1117&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff" />
 
-<br/><br/>
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dwonc&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb" width="95%" />
-
 </div>
 
 <br/>
@@ -620,9 +646,9 @@ graph TB
     end
 
     subgraph "⚙️ Backend"
-        SB[Spring Boot + Kotlin]
+        SB[Spring Boot · Java 17]
         FA[FastAPI]
-        DB[(PostgreSQL)]
+        DB[(MariaDB · MySQL)]
         RD[(Redis)]
         JQ[JOOQ]
         SB --> JQ
@@ -632,6 +658,7 @@ graph TB
 
     subgraph "📱 Native"
         SW[Swift iOS]
+        KT[Kotlin Android]
     end
 
     subgraph "☁️ Infra"
@@ -646,6 +673,7 @@ graph TB
     RN --> SB
     RE --> SB
     SW --> SB
+    KT --> SB
     SB --> CR
     SB --> AW
     CR --> NX
