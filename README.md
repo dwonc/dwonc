@@ -12,7 +12,7 @@
 
 <!-- Social Badges -->
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dwonc97@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1vzmqkJJMpCd_e8h0N_R56OLWzEuyIlwV/view?usp=sharing)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1UQcP0CoHRX1KqiL-UtYANdyUQXs0qDRi/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EB%8F%99%EC%9B%90-%EC%B5%9C-ba767b410/)
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@dwonc)
 
@@ -123,7 +123,7 @@
 </td>
 <td>
 
-### 🏢 WSY (할인꿀팁) — 스타트업 의뢰 MVP 주도 개발
+### 🏢 위치기반 커머스 스타트업 — 의뢰 MVP 주도 개발
 > 위치 기반 매장 할인/쿠폰 알림 서비스
 
 - **Spring Boot** API + **Flutter** 고객앱 + **React Native** 사장님앱 + **React** 관리자 웹
@@ -288,13 +288,13 @@ flowchart LR
 </tr>
 </table>
 
-<!-- WSY -->
+<!-- 위치 기반 할인 앱 -->
 <table>
 <tr>
 <td width="60" align="center">🏪</td>
 <td>
 
-### WSY 할인꿀팁 — 위치 기반 할인 알림 서비스
+### 위치 기반 할인 알림 서비스 — 스타트업 의뢰
 `스타트업 의뢰` `2026.02~03` `정식 버전 재의뢰(2026.09~)`
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
