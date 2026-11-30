@@ -109,10 +109,10 @@
 ### 💼 프리랜서 — 외주 개발
 > 요구 정리 → 범위 확정 → 화면·데이터 설계 → 구현 → 배포·운영까지
 
-- 퀵·화물 주선업체 **업무관리 웹(PWA) + 소개 홈페이지** 구축·AWS 운영 배포
+- 화물주선업체 **이음로지스** 업무관리 웹(PWA) + 소개 홈페이지([이음로지스.com](https://xn--2o2b21qeydter1j.com)) 구축·AWS 운영 배포
 - 위치 기반 할인 앱 MVP → **정식 버전 재의뢰**
 - 보건관리 업무용 **카카오톡 챗봇** 구축·납품
-- 복약 확인 서비스 **마음한알** 백엔드 — 약봉투 OCR·식약처 데이터 매칭 API (진행 중)
+- 복약 확인 서비스 **마음한알** 백엔드 — 약봉투 OCR·식약처 데이터 매칭 API 납품
 
 </td>
 </tr>
@@ -229,10 +229,10 @@ flowchart LR
 <td width="60" align="center">🚚</td>
 <td>
 
-### 퀵·화물 업무관리 웹 — 외주
+### 이음로지스 — 화물주선 업무관리 웹 ([이음로지스.com](https://xn--2o2b21qeydter1j.com))
 `외주` `운영 배포` `PWA`
 
-> 본사·지점·영업사원·고객사가 함께 쓰는 퀵·화물 접수·배차·정산 업무관리 웹 + 회사 소개 홈페이지
+> 화물주선업체의 본사·지점·영업사원·고객사가 함께 쓰는 퀵·화물 접수·배차·정산 업무관리 웹 + 회사 소개 홈페이지
 
 - 역할별 화면(본사·지점·영업·고객사)과 권한 설계, 설치형 웹앱(PWA)
 - 이해관계자 요구를 기능 단위로 정리해 범위를 문서로 확정한 뒤 구현
@@ -249,7 +249,7 @@ flowchart LR
 <td>
 
 ### 마음한알 — 약봉투 사진으로 복약 확인 (백엔드 외주)
-`외주` `진행 중` `2026.11~`
+`외주` `납품 완료` `2026.11`
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel_Functions-000000?style=flat-square&logo=vercel&logoColor=white)
